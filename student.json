@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "name": "Ali Khan",
+        "age": 20,
+        "roll_number": "CS101",
+        "grade": "A"
+    },
+    {
+        "id": 2,
+        "name": "Sara Ahmed",
+        "age": 22,
+        "roll_number": "CS102",
+        "grade": "B+"
+    },
+    {
+        "id": 3,
+        "name": "Bilal Hussain",
+        "age": 19,
+        "roll_number": "CS103",
+        "grade": "A-"
+    },
+    {
+        "id": 4,
+        "name": "Fatima Zahra",
+        "age": 21,
+        "roll_number": "CS104",
+        "grade": "B"
+    },
+    {
+        "id": 5,
+        "name": "Usman Ali",
+        "age": 23,
+        "roll_number": "CS105",
+        "grade": "A+"
+    },
+    {
+        "id": 6,
+        "name": "Hira Siddiqui",
+        "age": 20,
+        "roll_number": "CS106",
+        "grade": "B-"
+    },
+    {
+        "id": 7,
+        "name": "Danish Raza",
+        "age": 24,
+        "roll_number": "CS107",
+        "grade": "C+"
+    },
+    {
+        "id": 8,
+        "name": "Zainab Malik",
+        "age": 22,
+        "roll_number": "CS108",
+        "grade": "A"
+    },
+    {
+        "id": 9,
+        "name": "Hamza Tariq",
+        "age": 25,
+        "roll_number": "CS109",
+        "grade": "B+"
+    },
+    {
+        "id": 10,
+        "name": "Maryam Shah",
+        "age": 21,
+        "roll_number": "CS110",
+        "grade": "A-"
+    },
+    {
+        "id": 20,
+        "name": "usman nasir",
+        "age": 11,
+        "roll_number": "011",
+        "grade": "A-"
+    },
+    {
+        "id": 22,
+        "name": "Ekrash zahid",
+        "age": 22,
+        "roll_number": "090",
+        "grade": "A-"
+    },
+    {
+        "id": 100,
+        "name": "Ekrash",
+        "age": 17,
+        "roll_number": "0",
+        "grade": "A-"
+    }
+]
